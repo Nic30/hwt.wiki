@@ -5,6 +5,7 @@ Michal:
 http://chieffancypants.github.io/angular-hotkeys/
 * [TODO] posunut grapf pri sidebar
 * **otevreni vybrane veci z filebrowser, predpracovat editace**
+* error hlášky server-side
 
 Zuzana:
  * **[TODO] filebrowser napriklad tento, nebo jakykoli jiny,**
