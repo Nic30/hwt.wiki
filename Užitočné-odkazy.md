@@ -13,3 +13,5 @@
  * http://bl.ocks.org/lgersman/5310854 
  * -- selection
  * http://ag-grid.com/example-file-browser/fileBrowser.html
+
+ * https://github.com/chieffancypants/angular-hotkeys/
