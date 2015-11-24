@@ -1,4 +1,4 @@
-## h2. HWToolkit tvoří především
+## HWToolkit tvoří především
 
 * [[visualizer]] - Aplikace ve flask umožňující práci s HWToolkit metaobjekty a následnou syntézu do VHDL
 
