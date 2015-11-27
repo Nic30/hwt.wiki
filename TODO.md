@@ -5,6 +5,7 @@ Michal:
 1. zakotviť nalavo
 2. premyslieť ako to bude fungovať spolu s component edit dialogom
 * server-side user feedback
+1. Vymysliet kde sa budu vypisovat chybove hlasky miesto konzole
 * **code structure**
 
 Zuzana:
