@@ -1,7 +1,9 @@
 Michal: 
 * connection to next left boundary of component to allow router
  make more straight line for long nets
-* posunut grapf pri sidebar
+* sidebar
+1. zakotviť nalavo
+2. premyslieť ako to bude fungovať spolu s component edit dialogom
 * server-side user feedback
 * **code structure**
 
@@ -22,10 +24,11 @@ Zuzana:
 Marek:
 * multi-select with rectangle
 * rework connections.html/#dropdown/ul/li (repeat)
-* component edit dialog rework dupllicate code
+* component edit dialog rework duplicate code
 * add/delete component 
    1. filebrowser integration, templates
    2. **auto-generate component ID**
+   3. vizuálny štýl
 * **add/delete connection /construct external port (shortcut)**,
 predstava je takova ze kdyz se klikne na sit tak se jakoby nalinkuje na
 kurzor a kde se klikne tam se pripoji (i vickrat za sebou), zrusi se to pres
