@@ -14,8 +14,8 @@ Zuzana:
     1. Súvisí s add component (template)
     2. vyhledávání, náhled při táhnutí atd. není potřeba řešit teď. 
 * File browser 
-  1. **new, open,save**
-  2. export/save as
+  1. **new - save as**
+  2. export
 * find way how to allow temporary disable zoom/moving to allow copy of the text 
 * javaskriptova funkce ktera snizi jas a
  kontrast vsech objektu v svg (vse zasedne, a pak dalsi ukol bude pouzit to se
