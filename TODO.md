@@ -16,6 +16,7 @@ Zuzana:
 * File browser 
   1. **new - save as**
   2. export
+  3. **nazov aktualne otvoreneho suboru**
 * find way how to allow temporary disable zoom/moving to allow copy of the text 
 * javaskriptova funkce ktera snizi jas a
  kontrast vsech objektu v svg (vse zasedne, a pak dalsi ukol bude pouzit to se
