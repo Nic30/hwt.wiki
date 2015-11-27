@@ -26,5 +26,6 @@ kurzor a kde se klikne tam se pripoji (i vickrat za sebou), zrusi se to pres
 ESC a pri kliknuti a drzeni napr ctrl se misto pripojeni vytvori externi port
 
 Všetci:
- * [TODO] Stranka s demy
- * [TODO] sidebar object map
+ * **JSON format**
+ * Stranka s demy
+ * sidebar object map
