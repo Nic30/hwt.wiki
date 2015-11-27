@@ -23,6 +23,7 @@ Zuzana:
 
 Marek:
 * multi-select with rectangle
+* Menu shortcuts
 * rework connections.html/#dropdown/ul/li (repeat)
 * component edit dialog rework duplicate code
 * add/delete component 
