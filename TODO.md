@@ -3,6 +3,7 @@ Michal:
  make more straight line for long nets
 * posunut grapf pri sidebar
 * server-side user feedback
+* **code structure**
 
 Zuzana:
 * **výběr komponenty, kterou chci přidat** (i vymyslet) 
@@ -19,7 +20,9 @@ Marek:
 * multi-select with rectangle
 * rework connections.html/#dropdown/ul/li (repeat)
 * component edit dialog rework dupllicate code
-* add/delete component filebrowser integration, templates
+* add/delete component 
+   filebrowser integration, templates
+   **auto-generate component ID**
 * **add/delete connection /construct external port (shortcut)**,
 predstava je takova ze kdyz se klikne na sit tak se jakoby nalinkuje na
 kurzor a kde se klikne tam se pripoji (i vickrat za sebou), zrusi se to pres
