@@ -30,7 +30,8 @@ Marek:
    2. **auto-generate component ID**
    3. vizuálny štýl
    4. Cancel
-   5. add/edit externých portov, linkov  
+   5. add/edit externých portov, linkov 
+   6. Create, edit component data validation 
 * **add/delete connection /construct external port (shortcut)**,
 predstava je takova ze kdyz se klikne na sit tak se jakoby nalinkuje na
 kurzor a kde se klikne tam se pripoji (i vickrat za sebou), zrusi se to pres
