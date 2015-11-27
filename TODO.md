@@ -24,8 +24,8 @@ Marek:
 * rework connections.html/#dropdown/ul/li (repeat)
 * component edit dialog rework dupllicate code
 * add/delete component 
-   filebrowser integration, templates
-   **auto-generate component ID**
+   1. filebrowser integration, templates
+   2. **auto-generate component ID**
 * **add/delete connection /construct external port (shortcut)**,
 predstava je takova ze kdyz se klikne na sit tak se jakoby nalinkuje na
 kurzor a kde se klikne tam se pripoji (i vickrat za sebou), zrusi se to pres
