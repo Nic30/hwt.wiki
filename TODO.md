@@ -6,11 +6,14 @@ Michal:
 * **code structure**
 
 Zuzana:
-* **výběr komponenty, kterou chci přidat** (i vymyslet) 
-  * můj návrh je:
-    * kliknu na přidat otevře se mi na boku panel(done...) ve kterem bude prohlížeč souborů a někde budu mit okýnko s náhledem jak vypada dana komponenta, když ten soubor přetáhnu vpravo (do diagramu) tak se mi tam vloží
-    Súvisí s add component (template)
-    * vyhledávání, náhled při táhnutí atd. není potřeba řešit teď. 
+* výběr komponenty, kterou chci přidat (i vymyslet) 
+  můj návrh je:
+  kliknu na přidat otevře se mi na boku panel(done...) ve kterem bude prohlížeč souborů a někde budu mit okýnko s náhledem jak vypada dana komponenta, když ten soubor přetáhnu vpravo (do diagramu) tak se mi tam vloží
+    1. Súvisí s add component (template)
+    2. vyhledávání, náhled při táhnutí atd. není potřeba řešit teď. 
+* File browser 
+  1. **new, open,save**
+  2. export/save as
 * find way how to allow temporary disable zoom/moving to allow copy of the text 
 * javaskriptova funkce ktera snizi jas a
  kontrast vsech objektu v svg (vse zasedne, a pak dalsi ukol bude pouzit to se
