@@ -48,3 +48,5 @@ Všetci:
  * **JSON format**
  * Stranka s demy
  * sidebar object map
+ * compnent add ikonky v poliach
+http://www.w3schools.com/bootstrap/tryit.asp?filename=trybs_form_horizontal_all&stacked=h
