@@ -14,3 +14,4 @@
 * bootstrap input icon button http://www.bootply.com/86446
 * https://github.com/chieffancypants/angular-hotkeys/
 * http://oitozero.github.io/ngSweetAlert/#/home 
+* http://bost.ocks.org/mike/selection/
