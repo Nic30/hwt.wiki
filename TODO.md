@@ -1,11 +1,12 @@
 Michal: 
 * connection to next left boundary of component to allow router
  make more straight line for long nets
+  * component dragging
 * sidebar
 1. zakotviť nalavo
 2. premyslieť ako to bude fungovať spolu s component edit dialogom
-* server-side user feedback
-1. Vymysliet kde sa budu vypisovat chybove hlasky miesto konzole
+  * vyhledavac + preview pro pridavani komponent
+
 
 Zuzana:
 * výběr komponenty, kterou chci přidat (i vymyslet) 
@@ -24,9 +25,12 @@ Zuzana:
  zvyraznovanim...)
 
 Marek:
-* multi-select with rectangle
+* **clikhandlers.js cleanup**
+  * diagram editor přida do api metody: onComponentClick(component, componentElm), onNetClick(net), onPortClick(portItem, portItemElm, component, componentElm)
+  * onPortClick muze ziskat component pomoci d3.select(this).node().parentNode.__data__ 
+* select with rectangle (have a look at [[Užitočné odkazy]])
 * **Menu shortcuts**
-* rework connections.html/#dropdown/ul/li (repeat)
+* rework connections/templates/menu.html/ (repeat)
 * component edit dialog rework duplicate code
 * add/delete component 
    1. filebrowser integration, templates
