@@ -25,6 +25,7 @@ Zuzana:
  zvyraznovanim...)
 
 Marek:
+* fix multiple delete
 * **clikhandlers.js cleanup**
   * diagram editor přida do api metody: onComponentClick(component, componentElm), onNetClick(net), onPortClick(portItem, portItemElm, component, componentElm)
   * onPortClick muze ziskat component pomoci d3.select(this).node().parentNode.__data__ 
