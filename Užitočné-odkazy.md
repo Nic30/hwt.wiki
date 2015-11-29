@@ -15,3 +15,4 @@
 * https://github.com/chieffancypants/angular-hotkeys/
 * http://oitozero.github.io/ngSweetAlert/#/home 
 * http://bost.ocks.org/mike/selection/
+* grid (I tried and it looks awful) http://knowledgestockpile.blogspot.cz/2012/01/using-d3js-to-draw-grid.html
