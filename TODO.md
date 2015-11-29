@@ -6,7 +6,6 @@ Michal:
 2. premyslieť ako to bude fungovať spolu s component edit dialogom
 * server-side user feedback
 1. Vymysliet kde sa budu vypisovat chybove hlasky miesto konzole
-* **code structure**
 
 Zuzana:
 * výběr komponenty, kterou chci přidat (i vymyslet) 
@@ -15,27 +14,27 @@ Zuzana:
     1. Súvisí s add component (template)
     2. vyhledávání, náhled při táhnutí atd. není potřeba řešit teď. 
 * File browser 
-  1. **new - save as**
-  2. export
-  3. **nazov aktualne otvoreneho suboru**
+  1. export
+  2. **nazov aktualne otvoreneho suboru**
+  3. rýchla skratka pri save
 * find way how to allow temporary disable zoom/moving to allow copy of the text 
-* javaskriptova funkce ktera snizi jas a
+* Selections style 
+ javaskriptova funkce ktera snizi jas a
  kontrast vsech objektu v svg (vse zasedne, a pak dalsi ukol bude pouzit to se
  zvyraznovanim...)
 
 Marek:
 * multi-select with rectangle
-* Menu shortcuts
+* **Menu shortcuts**
 * rework connections.html/#dropdown/ul/li (repeat)
 * component edit dialog rework duplicate code
 * add/delete component 
    1. filebrowser integration, templates
    2. **auto-generate component ID**
-   3. vizuálny štýl
    4. Cancel
-   5. add/edit externých portov, linkov 
    6. Create, edit component data validation 
-* **add/delete connection /construct external port (shortcut)**,
+* add/edit/delete/link externých portov 
+* **Quickconnect construct external port (shortcut)**,
 predstava je takova ze kdyz se klikne na sit tak se jakoby nalinkuje na
 kurzor a kde se klikne tam se pripoji (i vickrat za sebou), zrusi se to pres
 ESC a pri kliknuti a drzeni napr ctrl se misto pripojeni vytvori externi port
