@@ -1,4 +1,4 @@
-##  Root
+###  Root
 ```javascript
 {
   'name': 'str',
@@ -6,7 +6,7 @@
   'nodes':[]
 }
 ```
-## PortReference
+### PortReference
 ```javascript
 {
   "id" : 0,       //id of node
@@ -14,7 +14,7 @@
 }
 ```
 
-## Net
+### Net
 ```javascript
 { 
   "name" : 'str', // optional
@@ -23,14 +23,14 @@
 }
 ```
 
-# Port
+### Port
 ```javascript
 {
   "name" :"str"
 }
 ```
 
-# PositionInfo
+### PositionInfo
 ```javascript
 {
   'x': 0,
@@ -38,7 +38,7 @@
 }
 ```
 
-## NodeType
+### NodeType
 ```javascript
 {
   "name" : 'str', // can be blackbox, vhdl or unit
@@ -46,7 +46,7 @@
 }
 ```
 
-## Node
+### Node
 ```javascript
 {
    "id" : 0, // unique id of node
