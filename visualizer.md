@@ -16,6 +16,7 @@ Hlavní části:
 * routing_node_container.js - pomocná "třída" se kterou pracuje NetRouter jejím účelem je naplánovat routovací uzly a zjednodušit tak vlastní routování.
 * tests.js             - testy v mocha/chai
 
+* [[JSON format of diagram]]
 
 
 ### hls/gantt
