@@ -17,6 +17,7 @@
 ## Net
 ```javascript
 { 
+  "name" : 'str', // optional
   "source" : PortReference,
   "targets" : [] // array of PortReference 
 }
