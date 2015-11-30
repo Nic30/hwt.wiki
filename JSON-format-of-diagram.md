@@ -1,4 +1,4 @@
-##  root
+##  Root
 ```javascript
 {
   'name': 'str',
@@ -6,7 +6,7 @@
   'nodes':[]
 }
 ```
-## portReference
+## PortReference
 ```javascript
 {
   "id" : 0,       //id of node
@@ -14,29 +14,29 @@
 }
 ```
 
-## net
+## Net
 ```javascript
 { 
-  "source" : portReference,
-  "targets" : [] // array of portReference 
+  "source" : PortReference,
+  "targets" : [] // array of PortReference 
 }
 ```
 
-# port
+# Port
 ```javascript
 {
   "name" :"str"
 }
 ```
 
-# node
+# Node
 ```javascript
 {
    "id" : 0, // unique id of node
    "name" : "str",
-   "isExternalPort" : true, // optional, meas that node is rendered as external port
+   "isExternalPort" : true, // optional, means that node is rendered as external port
    "direction" : "IN", // can be "IN" or "OUT"
-   "inputs" : [], // array of port
-   "outputs" : [] // array of port
+   "inputs" : [], // array of Port
+   "outputs" : [] // array of Port
 }
 ```
