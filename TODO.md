@@ -35,7 +35,6 @@ Marek:
 * component edit dialog rework duplicate code
 * add/delete component 
    1. filebrowser integration, templates
-   2. **auto-generate component ID**
    4. Cancel
    6. Create, edit component data validation 
 * add/edit/delete/link externých portov 
