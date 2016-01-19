@@ -2,7 +2,7 @@
 
 * [[visualizer]] - Aplikace ve flask umožňující práci s HWToolkit metaobjekty a následnou syntézu do VHDL
 
-* vhdl_toolkit - sada funkcí pro manipulaci s/tvorbu/čtení vhdl
+* [[vhdl_toolkit]] - sada funkcí pro manipulaci s/tvorbu/čtení vhdl
 
 * hls_toolkit - pokus o tvorbu hls syntetizatoru
 
