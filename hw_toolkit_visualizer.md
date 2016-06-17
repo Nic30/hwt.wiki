@@ -1,6 +1,7 @@
 ## hls/connections
 
-Schematic editor for hdl objects
+Schematic editor for hdl objects.
+
 Usual usage:
 * VHDL/Verilog editing and visualization.
 * Prototyping 
