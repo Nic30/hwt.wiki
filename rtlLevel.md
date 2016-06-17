@@ -8,4 +8,3 @@ optimalization of expressions, tree balancing ...
 Signal used by context, all operands, signal walkers  
 
 # Unit
-* VHDLUnit -Unit for context from VHDL entity
