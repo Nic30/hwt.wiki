@@ -1,15 +1,11 @@
-## HWToolkit tvoří především
+## HWToolkit structure
 
-* [[visualizer]] - Aplikace ve flask umožňující práci s HWToolkit metaobjekty a následnou syntézu do VHDL
+* [[cli_toolkit]] - drivers for Vivado/VivadoHL, IP-core generator, XDC builder
 
-* [[vhdl_toolkit]] - sada funkcí pro manipulaci s/tvorbu/čtení vhdl
+* [[hdl_toolkit]] - HDL (VHDL/Verilog) manipulation toolkit (generator, parser, simulator, etc.) it is kind of HDL metalangue or HLS.
 
-* hls_toolkit - pokus o tvorbu hls syntetizatoru
+* hls_toolkit - prototype of full HLS syntetisator (python -> VHDL/Verilog)
 
-* cpp_toolkit - zaklad parseru cpp
+* [[hw_toolkit_visualizer]] - Application written in Flask used for visualization of HDL objects and manipulation with them. Design is similar to Xilinx Vivado.
 
-* python_toolit - sada užitečných funkcí pro praci v pythonu
-
-* tcl_toolit - prozatím jen šablony pro generování kodu pro Vivado
-
-* vivado_toolkit - sada funkcí pro prácis Vivado/VivadoHL zejména co se týká IPcore
+* python_toolit - python utils
