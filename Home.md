@@ -12,7 +12,7 @@
 
 ## HWToolkit tutorials
 
-* [[What, where, why]]
+* [[FAQ]]
 
 * [[Most simple examples]]
 
