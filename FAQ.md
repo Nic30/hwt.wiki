@@ -5,7 +5,7 @@ What is the final product of this framework.
 * Verificated VHDL/Verilog/IPcore.
 
 Is this HLS?
-* It is somewhere between HLS and HDL. It offers HLS style of coding but in same time it allows you to manipulate with HLS objects. It means it is little bit slower to write a prototype in HLS, but you always see what is happening.
+* It is somewhere between HLS and HDL. It offers HLS style of coding but in same time it allows you to manipulate with HLS objects. It means it is little bit slower to write a prototype than you would in HLS, but you always see what is happening.
 
 Where to start?
 * By reading this tutorial or by looking on examples.
