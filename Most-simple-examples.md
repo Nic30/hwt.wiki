@@ -2,7 +2,7 @@ Tip: https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl
 
 Simplest Unit (alias module in Verilog or Entity + Architecture in VHDL)
 
-```
+```Python
 from hdl_toolkit.intfLvl import connect, Unit
 from hdl_toolkit.interfaces.std import Ap_none
 
