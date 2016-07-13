@@ -18,17 +18,15 @@ Vivado HLS or Catapult C comparison
 * This framework is not based on algorithmic synthesis and tops are usually described by component (Unit) and algorithms are written inside of this components.
 * This means component interface is not determined by parameter of functions and #pragma, but there is specific object representing interfaces which are used as parameters.
 * This is not Python to VHDL. If you wont to synthesize anything to HDL you have to use objects which does support this (for example RtlSignal instead of simple pythonic value).
-* You can import your existing HDL code into high level design.
 
 MyHdl comparison
 * This framework is not based on process analysis. It is just functionality. Components in this framework are usually composed by smart netlist generators. This approach is much more powerful a extensible.
 * Everything operation with HDL objects is convertible to HDL, this means there are no restriction for you code at all. In MyHdl convertible subset of python which is convertible to HDL is very restricted. 
 * You can import your existing HDL code into high level component.
 * In simulation any part of simulator or design can be accessed anytime in MyHdl this is not possible because processes are generators.
-* You can import your existing HDL code into high level design.
-
-
  
-  
-
+Compare to all HLS
+* You can import your existing HDL code into high level design.
+* You have real hdl simulator (with access to its internals) and verification environment like in System Verilog.  
+* You can control synthetisator. 
  
