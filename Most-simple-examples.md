@@ -4,7 +4,7 @@ Simplest Unit (alias module in Verilog or Entity + Architecture in VHDL)
 
 ```Python
 from hdl_toolkit.intfLvl import connect, Unit
-from hdl_toolkit.interfaces.std import Ap_none
+from hdl_toolkit.interfaces.std import Sig
 
 
 class SimpleUnit(Unit):
