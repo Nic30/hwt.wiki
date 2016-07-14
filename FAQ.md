@@ -1,5 +1,6 @@
 What is this framework?
-It is library for generating hardware, simulation, verification, IPcore packaging. It can import components from other languages and libraries (VHDL/Verilog/Vivado HLS/MyHdl...).
+It is library for generating hardware, simulation, verification, IPcore packaging.
+It can import components from other languages and libraries (VHDL/Verilog/Vivado HLS/MyHdl...).
 
 What is the final product of this framework.
 * Verificated VHDL/Verilog/IPcore.
@@ -27,6 +28,10 @@ MyHdl comparison
  
 Compare to all HLS
 * You can import your existing HDL code into high level design.
-* You have real hdl simulator (with access to its internals) and verification environment like in System Verilog.  
-* You can control synthetisator. 
+* You have real HDL simulator (with access to its internals) and verification environment like in System Verilog and you have powerful hi-level language which is easy extensible with C.  
+* You can control synthetisator.
+* You can use between behavioral, structural or algorithmic description together.
+* You can generate IP-cores and you can control and tweak the process.
+* None forces you to use everything you can simply use only one thing without caring of the rest.
+* Everything is extensible, there are no license problems or any special condition of use etc. 
  
