@@ -23,6 +23,7 @@ Discrete simulator of internal representation. Used as usual simulator with with
 ## syntetizator
 This module is used for generating of internal representation of HDL code. It is divided to two levels, InterfaceLevel and RtlLevel. Both are equivalent and interface level is more abstract. Interface level object are smart containers of rtl level objects. 
 
+
 * [[interfaceLevel]]
 This module is meant for writing a HDL code and for external synthesis tools/code generators. Most important classes are Unit, UnitFromHdl and Interface.
 From this classes you can build design, of your choice, there are not any constrains at all and you are able to write exactly same thinks which you would write in VHDL/Verilog.
