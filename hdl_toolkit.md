@@ -6,7 +6,7 @@ All (HDL) expressions are evaluable and there is set of walker functions used fo
 ##  hdlObject
 This module contains all hdl code object like process, entity, architecture, signal etc.
 It also contains predefined types and value classes, which are driving behaviour of operators on signals and values which are derived from these types.
-We call instances of classes from this module an "internal representation" (e. g. Signal object).
+We call instances of classes from this module an "internal representation" (e. g. RtlSignal object).
 
 ## interfaces
 This module contains predefined interface classes like AMBA AXI4, AXI-Lite, AXI-Stream, fifo interface, clk etc.
