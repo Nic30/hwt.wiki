@@ -16,17 +16,19 @@
 
 * [[Most simple examples]]
 
-* [[Basic entities as in VHDL/Verilog]]
+* [[Basic of interfaces]]
 
 * [[Basics of hierarchical designs]]
 
 * [[Importing from VHDL/Verilog/Vivado HLS/MyHdl]]
 
-* [[Custom interfaces]]
+* [[Basics of simulation and verification]]
+
+* [[Custom agent]]
 
 * [[Bitstream HOWTO]]
 
-* [[Advanced control of Vivado and other vendor synthesis tools]]
+* [[Advanced control of Vivado and other synthesis tools]]
 
 * [[IP cores]]
 
