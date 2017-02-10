@@ -1,18 +1,35 @@
 ## HWToolkit structure
 
-* [[cli_toolkit]] - drivers for Vivado/VivadoHL, IP-core generator, XDC builder
+* [[hwt.interfaces]] - Collection of most essential interfaces like Signal, Clk, Rst, Rst_n...
 
-* [[hdl_toolkit]] - HDL (VHDL/Verilog) manipulation toolkit (generator, parser, simulator, etc.) it is kind of HDL metalangue or HLS.
+* [[hwt.serializer]] - Convertors from internal represenatation to VHDL/IPcore/...
 
-* hls_toolkit - prototype of full HLS syntetisator (python -> VHDL/Verilog)
+* [[hwt.simulator]] - Signal based simulator and simulator utils.
 
-* [[hw_toolkit_visualizer]] - Application written in Flask used for visualization of HDL objects and manipulation with them. Design is similar to Xilinx Vivado.
+* [[hwt.synthesizer]] - Tolls for generating of internal representation from HWT hw description.
 
-* python_toolit - python utils
+* code - Contains most of code operations used in HWT hw descriptios like:
+    * If, Switch and other statements, 
+    * advanced connection methods like fitTo, connect, 
+    * arithemtic operators and functions like slr, isPow2, log2ceil
+ 
+
+
+* hwt.hdlObjects - Classes which reprezenting hdl structures like Entity, Architecture, RtlSignal, hdl types, etc. Object of these classes we call internal represenation of HWT. Most of this module is quite low level but there are some part which you will shurely use:
+    
+    * hwt.hdlObjects.typeShortcuts - this file contains definitions of most used hdl types which can be used in HWT hw descriptions
+    
+    * hwt.hdlObjects.constants - Most used constants like Time, Direction, etc...
+
+### Internals
+
+* hwt.pyUtils - general purpose python utils
 
 ## HWToolkit tutorials
 
 * [[FAQ]]
+
+structural
 
 * [[Most simple examples]]
 
@@ -20,20 +37,19 @@
 
 * [[Basics of hierarchical designs]]
 
-* [[Importing from VHDL/Verilog/Vivado HLS/MyHdl]]
 
+* [[Serializers]]
+
+behavioral
+
+Simulation and verification
 * [[Basics of simulation and verification]]
 
 * [[Custom agent]]
 
+
+Integration with another tools
 * [[Bitstream HOWTO]]
 
 * [[Advanced control of Vivado and other synthesis tools]]
 
-* [[IP cores]]
-
-* [[Interface arrays]]
-
-* [[Structural modelling + HLS]]
-
-* [[Custom HLS synthetisator]]

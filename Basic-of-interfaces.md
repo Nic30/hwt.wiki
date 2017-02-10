@@ -1,16 +1,15 @@
-In HDL you have to usually write all signals for every interface over and over. 
-Special object of interface allow you write much cleaner and simpler code.
-It also simplifies refactoring and speeds up prototyping.
 
-In this framework every interface (Signal is also interface) is derived from class Interface. Each interface can have subinterfaces and parameters.
+Tip: This was taken from Tip: This is https://github.com/Nic30/hwtLib/tree/master/hwtLib/interfaces/amba.py
+HWT offers special class called Interface which allows you to create any interface.
+Each interface derived from class Interfaces can have subinterfaces and parameters. Tristate, diferential and another special interfaces are supported, but lets keep things simple and lets start wit simple handshaked interface like AMBA AXI-Stream without any inheritance.
 
-For example:  
+For example:
 ```Python
-from hdl_toolkit.synthetisator.interfaceLevel.interface import  Interface
-from hdl_toolkit.synthetisator.param import Param
+from hwt.synthetisator.interfaceLevel.interface import  Interface
+from hwt.synthetisator.param import Param
 # D is shortcut for DIRECTION, s for Signal
-from hdl_toolkit.interfaces.std import s, D
-from hdl_toolkit.hdlObjects.typeShortcuts import vecT
+from hwt.interfaces.std import s, D
+from hwt.hdlObjects.typeShortcuts import vecT
 
 class AxiStream(Interface):
     """
@@ -23,17 +22,20 @@ class AxiStream(Interface):
 
     def _declr(self):
         # there we specify all child interfaces
-        self.last = s(masterDir=D.OUT)
-        self.data = s(masterDir=D.OUT, dtype=vecT(self.DATA_WIDTH))
+        # hierarchy can be deeper, there are no limitations
+        self.last = s() # masterDir=D.OUT
+        self.data = s(dtype=vecT(self.DATA_WIDTH))
         self.ready = s(masterDir=D.IN)
-        self.valid = s(masterDir=D.OUT)
-        self.strb = s(masterDir=D.OUT,
-                 dtype=vecT(self.DATA_WIDTH // 8))
+        self.valid = s()
+        self.strb = s(dtype=vecT(self.DATA_WIDTH // 8))
 ```
+
+Tip: This is https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/simpleAxiStream.py
 Now with interface specified we can use it anywhere without any restriction.
+
 ```Python
-from hdl_toolkit.intfLvl import connect, Param, Unit
-from hdl_toolkit.interfaces.amba import AxiStream
+from hwt.intfLvl import connect, Param, Unit
+from hwt.interfaces.amba import AxiStream # or choose your defined AxiStream ablowe
 
 
 class SimpleUnitAxiStream(Unit):
@@ -43,11 +45,12 @@ class SimpleUnitAxiStream(Unit):
             self.b = AxiStream()
         
     def _impl(self):
-        connect(self.a, self.b)
+        self.b ** self.a
 
 if __name__ == "__main__":
-    from hdl_toolkit.synthetisator.shortcuts import toRtl
-    print(toRtl(SimpleUnitAxiStream))
+    from hwt.synthetisator.shortcuts import toRtl
+    u = SimpleUnitAxiStream()
+    print(toRtl(u))
 ```
 
 The result is:
@@ -85,4 +88,7 @@ END ARCHITECTURE rtl;
 ```
 
 Now as you can see parameters are automatically discovered in interface and they does not have to be specified every time explicitly.
-There is function called _shareAllParams() which share all parameters from unit to all child objects (interfaces, subunits). And function _replaceParam(name, newValue) which replaces concrete parameter with new one. Or you simply can just set value of parameter by set(newVal) funtion of parameter. 
+There is function called _shareAllParams() which share all parameters from unit to all child objects (interfaces, subunits). And function _replaceParam(name, newValue) which replaces concrete parameter with new one. Or you simply can just set value of parameter by set(newVal) funtion of parameter.
+
+If you are planing to connect interfaces which are not same take look at connect(src, *destinations, exclude=set(), fit=False) function in hwt.code (there is more of usefull staff like packed/unpacked etc...).
+
