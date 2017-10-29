@@ -1,57 +1,15 @@
 
-Tip: This was taken from Tip: This is https://github.com/Nic30/hwtLib/tree/master/hwtLib/interfaces/amba.py
+
 HWT offers special class called Interface which allows you to create any interface.
 Each interface derived from class Interfaces can have subinterfaces and parameters. Tristate, diferential and another special interfaces are supported, but lets keep things simple and lets start wit simple handshaked interface like AMBA AXI-Stream without any inheritance.
 
 For example:
-```Python
-from hwt.synthetisator.interfaceLevel.interface import  Interface
-from hwt.synthetisator.param import Param
-# D is shortcut for DIRECTION, s for Signal
-from hwt.interfaces.std import s, D
-from hwt.hdlObjects.typeShortcuts import vecT
 
-class AxiStream(Interface):
-    """
-    AMBA AXI-stream interface 
-    http://www.xilinx.com/support/documentation/ip_documentation/ug761_axi_reference_guide.pdf
-    """
-    def _config(self):
-        # in _config method we specify everything which should be configurable from parent
-        self.DATA_WIDTH = Param(64)
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/interfaces/amba.py
 
-    def _declr(self):
-        # there we specify all child interfaces
-        # hierarchy can be deeper, there are no limitations
-        self.last = s() # masterDir=D.OUT
-        self.data = s(dtype=vecT(self.DATA_WIDTH))
-        self.ready = s(masterDir=D.IN)
-        self.valid = s()
-        self.strb = s(dtype=vecT(self.DATA_WIDTH // 8))
-```
-
-Tip: This is https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/simpleAxiStream.py
 Now with interface specified we can use it anywhere without any restriction.
 
-```Python
-from hwt.intfLvl import connect, Param, Unit
-from hwt.interfaces.amba import AxiStream # or choose your defined AxiStream ablowe
-
-
-class SimpleUnitAxiStream(Unit):
-    def _declr(self):
-        with self._asExtern():
-            self.a = AxiStream()
-            self.b = AxiStream()
-        
-    def _impl(self):
-        self.b ** self.a
-
-if __name__ == "__main__":
-    from hwt.synthetisator.shortcuts import toRtl
-    u = SimpleUnitAxiStream()
-    print(toRtl(u))
-```
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/simpleAxiStream.py
 
 The result is:
 ```vhdl
