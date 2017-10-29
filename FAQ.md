@@ -1,22 +1,22 @@
-##What is this framework?
+## What is this framework?
 
 It is library for generating hardware, simulation, verification, IPcore packaging.
 This library wos created in order to make live of hw developers easier, it has integration oriented features like VHDL/(System)Verilog/MyHdl/Vivado Hls cosynthesis/cosimulation.
 
-##Is this HLS?
+## Is this HLS?
 
 * It is somewhere between HLS and HDL. It offers HLS style of coding but in same time it allows you to manipulate with HLS objects. It means it is little bit slower to write a prototype than you would in HLS, but you always see what how and why is happening.
 
-##Where to start?
+## Where to start?
 * By runnig examples.
 
-##Where are examples?
+## Where are examples?
 
 * https://github.com/Nic30/hwtLib this library is full of examples and useful components.
 
 * Documentation is writen in form of docstrings. If you does not underestand feature, try simplifier example. There is also Gitter for hwt.
 
-##Vivado HLS or Catapult C comparison
+## Vivado HLS or Catapult C comparison
 
 * This framework is not based on algorithmic synthesis, algorithmic synthesis is just a module which can be used in design, this allows you write nice hierarchy and generate algorithmic part on the place where it should be.
 
@@ -24,16 +24,22 @@ This library wos created in order to make live of hw developers easier, it has i
 
 * This is not Python to VHDL. If you wont to synthesize anything to HDL you have to use objects which does support this (for example RtlSignal instead of simple pythonic value).
 
-##MyHdl comparison
+## MyHdl comparison
 
-* HWT is not based on process analysis. It is based od functionality. Components in HWT are usually composed by smart netlist generators. This approach is much more powerful a extensible. MyHdl is ment to be used just for single level simple components.
+* HWT is not based on process analysis. It is based od functionality. Components in HWT are usually composed by smart netlist generators. This approach is much more powerful a extensible. MyHdl is meant to be used just for single level simple components.
 
-* In HWT you are writting code generator, this mean everything is convertible to HDL, this means there are no restriction for you code at all. In MyHdl you are writting processes this means you are restricted in what you can write in such a process. 
+* In HWT you are writing code generator, this mean everything is convertible to HDL, this means there are no restriction for you code at all. In MyHdl you are writing processes this means you are restricted in what you can write in such a process. 
 
 * In HWT you can import your existing HDL code into high level component.
 
+## Veriloggen comparision
 
-#Compare to all HLS and other hdl code generators
+* Veriloggen is wrapper around Verilog construct in python, hwt is HDL independent.
+
+* Veriloggen has only external simulator and does not any UVM like environment, hwt has own simulator + SystemC wrappers both allow runtime simulator access and modification of simulation agents and data.
+
+
+# Compare to all HLS and other hdl code generators
 
 * You can import your existing HDL code into high level design.
 
