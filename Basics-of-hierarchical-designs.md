@@ -1,36 +1,6 @@
-Tip: This is https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/hierarchy/simple.py
-
 Lets have a SimpleUnit from previous example and lets create wrapper for it and stick with the basics.
 
-```python
-from hwt.interfaces.std import Signal
-from hwt.intfLvl import Unit
-from hwtLib.samples.iLvl.simple import SimpleUnit
-
-
-class SimpleSubunit(Unit):
-    def _declr(self):
-        self.a = Signal()
-        self.b = Signal()
-        
-        # there we instantiate our subunit and register it by assigning to property of self 
-        # it can be done in done in _impl as well,
-        # but if you do it there it offers more possibilities for parallelization
-        # and any configuration for unit has to be made before registering in _impl
-        self.subunit0 = SimpleUnit()
-
-    def _impl(self):
-        u = self.subunit0
-        u.a ** self.a
-        self.b ** u.b
-        
-
-if __name__ == "__main__":
-    from hwt.synthesizer.shortcuts import toRtl
-    u = SimpleSubunit()
-    print(toRtl(u))
-``` 
-
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/hierarchy/simple.py
 After running the subunit is instantiated in our wrapper named SimpleSubunit.
 Note that the compiled code is ordered in complile order (top at the end...). 
 
@@ -96,7 +66,7 @@ END ARCHITECTURE rtl;
 ```
 
 Works same with any interface/unit combination. If you forgot to connect ports there are two main errors. 
-1. unit was removed by optimalizer because its outputs have no effect. 
+1. unit was removed by optimizer because its outputs have no effect. 
 2. Input port is constant but has no value. 
 
 Tip: See for yourself at https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/errors
