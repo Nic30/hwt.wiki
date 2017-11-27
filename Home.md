@@ -7,6 +7,8 @@ Desing in in form of Unit instance. From this instance it is possible to generat
 
 ## HWT structure
 
+* [[hwt.hld]] - HDL related objects for internal representation
+
 * [[hwt.interfaces]] - Collection of most essential interfaces like Signal, Clk, Rst, Rst_n...
 
 * [[hwt.serializer]] - Converters from internal representation to VHDL/Verilog/SystemC/IPcore/...
@@ -48,17 +50,10 @@ Desing in in form of Unit instance. From this instance it is possible to generat
 
 * [[Basics of hierarchical designs]]
 
-* [[Serializers]]
 
 
 Simulation and verification
 * [[Basics of simulation and verification]]
 
 * [[Custom agent]]
-
-
-Integration with another tools
-* [[Bitstream HOWTO]]
-
-* [[Advanced control of Vivado and other synthesis tools]]
 
