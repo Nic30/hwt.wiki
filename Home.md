@@ -1,4 +1,8 @@
-## HWToolkit structure
+## HWT design workflow
+
+![hwt_design_paths](hwt_design_paths.png)
+
+## HWT structure
 
 * [[hwt.interfaces]] - Collection of most essential interfaces like Signal, Clk, Rst, Rst_n...
 
