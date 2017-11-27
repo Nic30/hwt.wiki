@@ -2,6 +2,9 @@
 
 ![hwt_design_paths](hwt_design_paths.png)
 
+Desing in in form of Unit instance. From this instance it is possible to generate target HDL/IPcore. Or it can be simulated.
+
+
 ## HWT structure
 
 * [[hwt.interfaces]] - Collection of most essential interfaces like Signal, Clk, Rst, Rst_n...
@@ -27,11 +30,17 @@
 
 ### Internals
 
+* structure hwt of typesystem
+
+![hwt_type_system_parts](hwt_type_system_parts.png)
+
 * hwt.pyUtils - general purpose python utils
 
-* [[FAQ]]
+
 
 ## HWToolkit tutorials
+
+* [[FAQ]]
 
 * [[Most simple examples]]
 
