@@ -1,5 +1,5 @@
 
-#Simple
+# Simple
 
 Simplest Unit (alias module in Verilog or Entity + Architecture in VHDL)
 Lets start with unit with two signals 
@@ -34,7 +34,7 @@ BEGIN
 END ARCHITECTURE rtl;
 ```
 
-#SimpleUnitWithParam
+# SimpleUnitWithParam
 
 
 Now lets make unit customizable. 
