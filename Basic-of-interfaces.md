@@ -5,7 +5,7 @@ Each interface derived from class Interfaces can have subinterfaces and paramete
 
 For example:
 
-https://github.com/Nic30/hwtLib/tree/master/hwtLib/interfaces/amba.py
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/amba/axiLite.py
 
 Now with interface specified we can use it anywhere without any restriction.
 
