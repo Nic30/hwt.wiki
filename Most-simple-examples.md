@@ -4,7 +4,7 @@
 Simplest Unit (alias module in Verilog or Entity + Architecture in VHDL)
 Lets start with unit with two signals 
 
-https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/simple.py
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/simple.py
 
 After running the script we see our hdl code on the screen.
 Note that the docstiring of unit is also converted
@@ -41,7 +41,7 @@ Now lets make unit customizable.
 We will add parameter for unit and customize datatype of signals. 
 (Of course you can just override constructor but it is not detectable by HWT and no generic would appear, only value would be used. We wont to have nice generic in VHDL or parameter in Verilog. That is why we used Param class which is detectable by HWT and is synthesised like so.)
 
-https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/iLvl/simpleWithParam.py
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/simpleWithParam.py
 
 Now we can see that our DATA_WIDTH is now is in generic section. And width of a,b is specified by this generic.
 
