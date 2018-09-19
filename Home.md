@@ -17,7 +17,7 @@ Desing in in form of Unit instance. From this instance it is possible to generat
 
 * [[hwt.synthesizer]] - Tools for generating of internal representation from HWT hw description.
 
-* code - Contains most of code operations used in HWT hw descriptions like:
+* hwt.code - Contains most of code operations used in HWT hw descriptions like:
     * If, Switch and other statements, 
     * advanced connection methods like fitTo, connect, 
     * arithmetic operators and functions like slr, isPow2, log2ceil
