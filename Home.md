@@ -24,6 +24,7 @@ Design is Unit instance (hilevel netlist). From this instance it is possible to 
 ## Structure hwt of type system
 
 ![hwt_type_system_parts](hwt_type_system_parts.png)
+
 HdlType definitions are stored in [hwt.hdl.types](https://github.com/Nic30/hwt/tree/master/hwt/hdl/types).
 Operators and conversions are defined on HdlType class. This methods are called from RtlSignal/Signal/Value instances. HdlType instance is available in _dtype property of RtlSignal/Signal/Value. Each HdlType class has also specific Value class for example HdlType Bits has Value class BitsVal.
 
