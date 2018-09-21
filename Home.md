@@ -33,21 +33,15 @@ Desing in in form of Unit instance. From this instance it is possible to generat
 ![hwt_type_system_parts](hwt_type_system_parts.png)
 
 
-
 ## HWToolkit tutorials
 
-* [[FAQ]]
-
 * [[Most simple examples]]
-
 * [[Basic of interfaces]]
-
 * [[Basics of hierarchical designs]]
 
 
+## Simulation and verification
 
-Simulation and verification
 * [[Basics of simulation and verification]]
-
 * [[Custom agent]]
 
