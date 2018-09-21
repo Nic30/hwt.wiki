@@ -32,6 +32,9 @@ For user specified types may also require to specify serialization method for ty
 
 ## HWToolkit tutorials
 
+There are plenty of examples and real designs in [hwtLib](https://github.com/Nic30/hwtLib/tree/master/hwtLib).
+Most simple have entry level documentation.
+
 * [[Most simple examples]]
 * [[Basic of interfaces]]
 * [[Basics of hierarchical designs]]
