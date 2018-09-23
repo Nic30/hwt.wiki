@@ -1,6 +1,6 @@
 Lets have a SimpleUnit from previous example and lets create wrapper for it and stick with the basics.
 
-https://github.com/Nic30/hwtLib/blob/master/hwtLib/samples/hierarchy/simpleSubunit.py
+https://github.com/Nic30/hwtLib/blob/master/hwtLib/examples/hierarchy/simpleSubunit.py
 
 After running the subunit is instantiated in our wrapper named SimpleSubunit.
 Note that the compiled code is ordered in complile order (top at the end...). 
@@ -70,5 +70,5 @@ Works same with any interface/unit combination. If you forgot to connect ports t
 1. unit was removed by optimizer because its outputs have no effect. 
 2. Input port is constant but has no value. 
 
-Tip: See for yourself at https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/errors
+Tip: See for yourself at https://github.com/Nic30/hwtLib/tree/master/hwtLib/examples/errors
 
