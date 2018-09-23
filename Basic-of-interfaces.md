@@ -9,7 +9,7 @@ https://github.com/Nic30/hwtLib/tree/master/hwtLib/amba/axi4Lite.py
 
 Now with interface specified we can use it anywhere without any restriction.
 
-https://github.com/Nic30/hwtLib/tree/master/hwtLib/samples/simpleAxiStream.py
+https://github.com/Nic30/hwtLib/tree/master/hwtLib/examples/simpleAxiStream.py
 
 The result is:
 ```vhdl
