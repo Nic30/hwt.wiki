@@ -50,4 +50,4 @@ The jungle of HW development frameworks was quite a wild place in 2018 but we ca
 |---------|-----------------------------------|----------|-------------------------------------------|
 | hwt     | hwt.simulator, pycocotb           | hwtHls   | python packagin tools (pip, setuptools)   |
 | chisel3 | chisel3.testers, chisel-iotesters | dsptools | scala packaging tools (sbt)               |
-| yosys   | -                                 | -        | c buildsystems (makefile, meson)          |
+| yosys   | -                                 | -        | yosys/techlibs, c buildsystems (makefile, meson)          |
