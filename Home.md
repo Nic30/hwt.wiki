@@ -1,4 +1,4 @@
-## What are the HW development frameworks usually consists of? 
+## Structure of common HW development framework
 
 The jungle of HW development frameworks was quite a wild place in 2018 but we can see some patterns across all frameworks. Main parts are of such a framework are: 
 
