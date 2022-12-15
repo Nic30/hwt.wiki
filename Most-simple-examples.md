@@ -43,7 +43,10 @@ We will add parameter for unit and customize datatype of signals.
 
 https://github.com/Nic30/hwtLib/tree/master/hwtLib/examples/simpleWithParam.py
 
-Now we can see that our DATA_WIDTH is now is in generic section. And width of a,b is specified by this generic.
+Now we can see that our DATA_WIDTH is now is in generic section. However the width of a,b is evaluated to a constant.
+By default each Param instance is expanded to its constant and the constant is used everywhere.
+This is beneficial as the constant can be used anywhere in the python without any special care.
+It is possible to keep generics/params in original form using constant signal (use is_const property of RtlSignal).
 
 ```vhdl
 LIBRARY IEEE;
