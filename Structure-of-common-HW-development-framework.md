@@ -41,7 +41,7 @@ The jungle of HW development frameworks was quite a wild place in 2018 but we ca
 
 |         | 1.                             | 2.                              | 3.                    |
 |---------|--------------------------------|---------------------------------|-----------------------|
-| hwt     | hwt.code, hwt.hdlObject        | hwt.serializer, hdlConvertor    | hwtLib                |
+| hwt     | hwt.code, hwt.hdl              | hwt.serializer, hdlConvertor    | hwtLib                |
 | chisel3 | chisel3.core, chisel3.internal.firrlt | chisel3.internal.firrlt  | chisel3.utils         |
 | yosys   | yosys::RTLIL, verilog          |  yosys/frontends, yosys/backends| -                     |
 
