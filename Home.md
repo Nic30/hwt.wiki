@@ -1,4 +1,9 @@
-## HWT in wider context of similar libraries
+## What is HWT
+
+HWT is a library for hardware description as well as for hardware generators.
+It integrates API for simulator, IP core packages and code transformations.
+It is meant to shield you from "tricky features" of VHDL/Verilog and tools related to them.
+It is build for automation and Very-large-scale integration (VLSI) as well as for small projects and rapid developement.
 
 * [[Structure of common HW development framework]]
 
@@ -7,46 +12,46 @@
 
 ![hwt_design_paths](hwt_design_paths.png)
 
-Design is Unit instance (hilevel netlist). From this instance it is possible to generate target HDL/IPcore. Or it can be simulated.
+HwModule is a main class from which all hardware components inherit. In HWT every user design is actually a design generator.
+User specifies IO, configuration and internal code in HwModule by overriding of its methods.
+HwModule is normal python class, objects of it are recognizing HW relate object in attribute setter.
+
+Hwt main internal representation is a high level netlist (RtlNetlistCtx) composed of statement (HdlStatement) and operator nodes (HOperatorNode) interconnected with signals (RtlSignal).
+The design can be hierarchical. And can be converted to most common HDL languages like VHDL, SystemVerilog or SystemC
+The netlist itself is generated directly by user e.g. hwt.code.If/Switch. 
+
+## Why and how to learn HWT?
+
+If you know Verilog, you know that the language itself is easy but the hardware description is hard.
+In this case the HWT, API is basically just HwModule class with `hwConfig()`, `hwDeclr()`,
+`hwImpl()`, `_sig()`, `_reg()` method, `hwt.code.If/Switch`, `to_rtl()`, some types form `hwt.hdl.types`.
+It is something which you can learn in 30 minutes from examples in [hwtLib](https://github.com/Nic30/hwtLib) if you know python.
+Hwt uses python exceptions to report design issues early which makes it easy to experiment with.
+The python acts as a preprocessor and generates HDL code objects.
+The design description obeys same rules as in VHDL/Verilog except it does not need explicit sensitivity lists
+and does not assignment to non constant slices on bit vectors.
+
+So if you know Verilog/VHDL you practically already know HWT and you can youse Python as powerful preprocessor.
+Together with HWT asserts, analysis, introspectivity, simulator API and the most common components in [hwtLib](https://github.com/Nic30/hwtLib)
+your work efficiency can be dramatically improved.
 
 
-## HWT structure
-
-* hwt.interfaces - Collection of most essential interfaces like Signal, Clk, Rst, Rst_n...
-* hwt.serializer - Converters from internal representation to VHDL/Verilog/SystemC/IPcore/...
-* [[hwt.simulator]] - RTL based simulator and simulator utils.
-* hwt.synthesizer - Tools for generating of internal representation from HWT hw description.
-* hwt.code - Contains most of code operations used in HWT hw descriptions like:
-    * If, Switch and other statements, 
-    * arithmetic operators and functions like slr, isPow2, log2ceil
- 
-* hwt.hdl - Classes which representing hdl structures like Entity, Architecture, RtlSignal, hdl types, etc. Object of these classes we call internal representation of HWT. Most of this module is quite low level but there are some part which you will surely use:
-    
-    * hwt.hdl.typeShortcuts - this file contains definitions of most used hdl types which can be used in HWT hw descriptions
-    * hwt.hdl.constants - Most used constants like Time, Direction, etc...
-* hwt.pyUtils - general purpose python utils
 
 ## Structure hwt of type system
 
-![hwt_type_system_parts](hwt_type_system_parts.png)
+![hwt_types](hwt_types.png)
 
 HdlType definitions are stored in [hwt.hdl.types](https://github.com/Nic30/hwt/tree/master/hwt/hdl/types).
-Operators and conversions are defined on HdlType class. This methods are called from RtlSignal/Signal/Value instances. HdlType instance is available in _dtype property of RtlSignal/Signal/Value. Each HdlType class has also specific Value class for example HdlType Bits has Value class BitsVal.
+Operators and conversions are defined on HdlType class. These methods are called from RtlSignal/HwIOSignal/HConst instances.
+HdlType instance is available in _dtype property.
 
-For user specified types may also require to specify serialization method for type and type value in serializer class.
+HWT uses C-like strongly typed typesystem where HBits corresponds to integer type, HStruct to struct etc.
 
-## HWToolkit tutorials
+In addition it contains HStream which is used mainly to represent data constraint which are used to compute
+some optimization. It can not be used as a value of signal which has direct HW representation.
 
-There are plenty of examples and real designs in [hwtLib](https://github.com/Nic30/hwtLib/tree/master/hwtLib).
-Most simple have entry level documentation.
-
-* [[Most simple examples]]
-* [[Basic of interfaces]]
-* [[Basics of hierarchical designs]]
-
-
-## Simulation and verification
-
-* [[Basics of simulation and verification]]
-* [[Custom agent]]
+HFloat and HFunctions can be used for HDL but it does not define any HW operator.
+The reason for HFloat not defining any HW operator is that, there are many realizations of the same operator.
+The process of selection is non trivial and commonly uses hard blocks. From this reasons this is excluded from HWT
+and it is implemented in hwtHls which has the infrastructure required for complex design decisions.
 
