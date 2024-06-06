@@ -8,7 +8,7 @@ It is build for automation and Very-large-scale integration (VLSI) as well as fo
 * [[Structure of common HW development framework]]
 
 
-## HWT design workflow
+## Design workflow
 
 ![hwt_design_paths](hwt_design_paths.png)
 
@@ -37,7 +37,7 @@ your work efficiency can be dramatically improved.
 
 
 
-## Structure hwt of type system
+## Type system
 
 ![hwt_types](hwt_types.png)
 
