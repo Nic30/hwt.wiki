@@ -14,7 +14,7 @@ It is build for automation and Very-large-scale integration (VLSI) as well as fo
 
 HwModule is a main class from which all hardware components inherit. In HWT every user design is actually a design generator.
 User specifies IO, configuration and internal code in HwModule by overriding of its methods.
-HwModule is normal python class, objects of it are recognizing HW relate object in attribute setter.
+HwModule is normal Python class, objects of it are recognizing HW relate object in attribute setter.
 
 Hwt main internal representation is a high level netlist (RtlNetlistCtx) composed of statement (HdlStatement) and operator nodes (HOperatorNode) interconnected with signals (RtlSignal).
 The design can be hierarchical. And can be converted to most common HDL languages like VHDL, SystemVerilog or SystemC
@@ -25,13 +25,13 @@ The netlist itself is generated directly by user e.g. hwt.code.If/Switch.
 If you know Verilog, you know that the language itself is easy but the hardware description is hard.
 In this case the HWT, API is basically just HwModule class with `hwConfig()`, `hwDeclr()`,
 `hwImpl()`, `_sig()`, `_reg()` method, `hwt.code.If/Switch`, `to_rtl()`, some types form `hwt.hdl.types`.
-It is something which you can learn in 30 minutes from examples in [hwtLib](https://github.com/Nic30/hwtLib) if you know python.
-Hwt uses python exceptions to report design issues early which makes it easy to experiment with.
-The python acts as a preprocessor and generates HDL code objects.
+It is something which you can learn in 30 minutes from examples in [hwtLib](https://github.com/Nic30/hwtLib) if you know the Python.
+Hwt uses Python exceptions to report design issues early which makes it easy to experiment with.
+The Python acts as a preprocessor and generates HDL code objects.
 The design description obeys same rules as in VHDL/Verilog except it does not need explicit sensitivity lists
 and does not assignment to non constant slices on bit vectors.
 
-So if you know Verilog/VHDL you practically already know HWT and you can youse Python as powerful preprocessor.
+So if you know Verilog/VHDL you practically already know HWT and you can use Python as powerful preprocessor.
 Together with HWT asserts, analysis, introspectivity, simulator API and the most common components in [hwtLib](https://github.com/Nic30/hwtLib)
 your work efficiency can be dramatically improved.
 
